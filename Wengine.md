@@ -8,6 +8,10 @@ Application-сервер
 
 **wengine/wsserver** - websocket сервер.
 
+**wengine/solis** - шифрование websocket-траффика.
+
+**wengine/aristo** - управление доступом объектов к ресурсам.
+
 
 
 **wengine/core/dashboard** - Модуль для работы с дашбоардами(создание/удаление/получение данных для отображения в дашбоарде)
