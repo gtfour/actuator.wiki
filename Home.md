@@ -33,7 +33,7 @@ javascript@cjr
 В задачу парсинга входит получить путь до любого файла и преобразовать его в массив массивов текстовых строк.
 За парсинг отвечает пакет **actuator/cuda**. Сейчас хочу реализовать механизм добавления кастомных фильтров c такой башкой:
 
-func( lineAsArray []string , delims [][]int , data [][]int)(ndelims [][]int , ndata [][]int)
+    func( lineAsArray []string , delims [][]int , data [][]int)(ndelims [][]int , ndata [][]int)
 
 lineAsArray - массив содержащий все символы строки
 delims      - индексы разделителей в этой строке
