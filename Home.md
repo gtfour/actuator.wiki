@@ -55,6 +55,11 @@ Hi there!
 * golang
 * angularjs
 * adminlte
+* gin-gonic
+* mgo
+* boltdb
+* bootstrap
+* jquery
 
 
 
