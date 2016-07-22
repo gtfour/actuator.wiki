@@ -44,9 +44,9 @@ data        - индексы данных строки
 Входная строка:  **"hello":"Jessie:'http:///www.google.com'"**
 Выходные данные: 
 
-data     = [[1 5] [9 39]]           (hello и Jessie:'http:///www.google.com')
-delims   = [[0 0] [6 8] [40 40]]  
-template = "{{index .Data 0}}":"{{index .Data 1}}"
+> data     = [[1 5] [9 39]]           (hello и Jessie:'http:///www.google.com')
+> delims   = [[0 0] [6 8] [40 40]]  
+> template = "{{index .Data 0}}":"{{index .Data 1}}"
 
 
 
