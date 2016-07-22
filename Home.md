@@ -39,9 +39,9 @@ lineAsArray - массив содержащий все символы строк
 delims      - индексы разделителей в этой строке
 data        - индексы данных строки
 
-Пример работы модуля actuator/cuda:
+Пример работы модуля actuator/cuda ( https://github.com/gtfour/actuator/blob/master/client/src/client/test_cuda4.go ):
 
-Входная строка:  _"hello":"Jessie:'http:///www.google.com'"_
+Входная строка:  **"hello":"Jessie:'http:///www.google.com'"**
 
 
 
