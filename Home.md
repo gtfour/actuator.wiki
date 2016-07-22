@@ -42,6 +42,12 @@ data        - индексы данных строки
 Пример работы модуля actuator/cuda ( https://github.com/gtfour/actuator/blob/master/client/src/client/test_cuda4.go ):
 
 Входная строка:  **"hello":"Jessie:'http:///www.google.com'"**
+Выходные данные: 
+
+data     = [[1 5] [9 39]]           (hello и Jessie:'http:///www.google.com')
+delims   = [[0 0] [6 8] [40 40]]  
+template = "{{index .Data 0}}":"{{index .Data 1}}"
+
 
 
 
