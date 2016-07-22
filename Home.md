@@ -13,9 +13,7 @@ Hi there!
 
 Назначение:
 
-* ****:
-
-[Агентская часть](https://github.com/gtfour/actuator/wiki/Client)
+[Client](https://github.com/gtfour/actuator/wiki/Client)
 
 Управление/мониторинг конфигурационных/лог файлов. Мониторинг всех остальных файлов (pid, lock, sock и т.д.)
 
