@@ -1,9 +1,11 @@
 Hi there!
 Заранее хочу выразить ОГРОМНУЮ БЛАГОДАРНОСТЬ чувакам с этих конференций за их оперативные и правильные советы:
 
-golang@cjr
-linux@cjr
-javascript@cjr
+**golang@cjr**
+
+**linux@cjr**
+
+**javascript@cjr**
 
 
 
