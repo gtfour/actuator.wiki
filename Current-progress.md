@@ -9,4 +9,9 @@
 
 ## Wengine(application-сервер):
 
-**/actuator/wengine/src/wengine/wengine.go**
+**/actuator/wengine/src/wengine/wengine.go** - это обычный веб-сервер на основе gin-gonic. Тут есть стандартные урл для аутентификации и получения списка моих дашбоардов.
+
+**/actuator/wengine/src/wengine/dbsync.go** - заполнение базы mongoDb пользовательскими данными.
+
+**/actuator/wengine/src/wengine/test_activa.go** - создание таска и запись его в db.
+
