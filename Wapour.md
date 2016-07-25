@@ -31,7 +31,11 @@ Web-сервер
 
 **wapour/userspace** - тут находяться предстваления для отрисовки пользовательских дашбоардов
 
-**wapour/index** - тут находяться обработчики login(get), login(post), logoout(post) а также функции для отдачи левого меню в формате json.
+**wapour/index** - тут находятся обработчики login(get), login(post), logoout(post) а также функции для отдачи левого меню в формате json.
+
+**wapour/dashboard** - тут функции для отдачи дашбоардов в admin-view.
+
+**wapour/api** - тут находится api для работы с сервером wengine.
 
 
 
