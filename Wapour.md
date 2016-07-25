@@ -29,6 +29,14 @@ Web-сервер
     w := userstorage.FindWrapper(user_id,token_id)
 
 
+**wapour/userspace** - тут находяться предстваления для отрисовки пользовательских дашбоардов
+
+**wapour/index** - тут находяться обработчики login(get), login(post), logoout(post) а также функции для отдачи левого меню в формате json.
+
+
+
+
+
 
 
  
