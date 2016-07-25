@@ -13,5 +13,5 @@
 
 **/actuator/wengine/src/wengine/dbsync.go** - заполнение базы mongoDb пользовательскими данными.
 
-**/actuator/wengine/src/wengine/test_activa.go** - создание таска и запись его в db.
+**/actuator/wengine/src/wengine/test_activa.go** - создание таска и запись его в mongodb.
 
